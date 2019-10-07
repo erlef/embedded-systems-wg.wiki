@@ -1,6 +1,7 @@
 # October 7, 2019
 
 Present: Frank Hunleth, Hideki Takase, Peer Stritzinger
+
 Next meeting: October 21, 2019, 12:00 UTC, https://smartrent.zoom.us/j/2999021001
 
 ## Discussion
