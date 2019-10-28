@@ -1,3 +1,20 @@
+# October 21, 2019
+
+Present: Frank Hunleth, Justin Schneck, Yutaka Kikuchi, Hideki Takase, Peer Stritzinger
+
+Next meeting: November 4th, 2019, 12:00 UTC, https://smartrent.zoom.us/j/2999021001
+
+## Discussion
+
+We recapped the discussion from the previous meeting about reaching out to the marketing team at Very about building out a website to represent our group.
+
+We spent time discussing the need to formalize a request for funds from the EEF. During this time we discussed possible initial projects that these funds could be applied to.
+
+## Action Items
+
+* All: Continue to provide websites to use as examples for marketing to form a look and feel for our site.
+* Peer: Take an initial pass at writing up a document for requesting funds from EEF.
+
 # October 7, 2019
 
 Present: Frank Hunleth, Hideki Takase, Peer Stritzinger
