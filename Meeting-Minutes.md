@@ -1,3 +1,30 @@
+# January 13th, 2020
+
+Present: Frank Hunleth, Justin Schneck, Hideki Takase, Peer Stritzinger, João Freitas
+Next meeting: January 27th, 2019, 12:00 UTC, https://smartrent.zoom.us/j/2999021001
+
+## Discussion
+
+Embedded Erlang website proposal
+
+Frank needs to send out an update to the board.
+Peer received response from the board that the working group needs to vote to support the proposals. We discussed the voting that is listed in the bi laws.
+
+A vote was held on the proposal for developing a marketing site to promote the working group.
+
+In Favor:
+Frank
+Peer
+Justin
+Jao
+Hideki
+
+Frank opened discussion about a new proposal regarding distribution of pre compiled binaries of native code through hex. The example is for ports and nifs with c and c++ code requiring complicated build environment setups cause frustration for developers. The idea has the support of the tools and packaging working group. 
+
+Peer discussed a proposal for speeding up the boot time for Erlang VM. Through discussion with the Erlang core, Peer has discovered that a majority of the start up time is used with loading lots of beam files at boot. 
+
+We discussed who is available to fulfill the engineering that would be required to perform the work on the two new proposals. 
+
 # October 21, 2019
 
 Present: Frank Hunleth, Justin Schneck, Yutaka Kikuchi, Hideki Takase, Peer Stritzinger
