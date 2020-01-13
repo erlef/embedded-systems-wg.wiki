@@ -16,7 +16,7 @@ In Favor:
 Frank
 Peer
 Justin
-Jao
+João
 Hideki
 
 Frank opened discussion about a new proposal regarding distribution of pre compiled binaries of native code through hex. The example is for ports and nifs with c and c++ code requiring complicated build environment setups cause frustration for developers. The idea has the support of the tools and packaging working group. 
