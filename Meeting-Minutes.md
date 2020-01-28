@@ -40,10 +40,10 @@ The call closed with a discussion about upcoming conferences attendance.
 
 ## Upcoming conference attendance 
 
-EMPEX LA - Peer
-CodeBEAM SF - Frank, Hideki
-CodeBEAM STO - Peer, maybe Joao
-Lonestar Elixir - Justin
+* EMPEX LA - Peer
+* CodeBEAM SF - Frank, Hideki
+* CodeBEAM STO - Peer, maybe Joao
+* Lonestar Elixir - Justin
 
 # January 13th, 2020
 
