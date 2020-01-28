@@ -1,3 +1,43 @@
+# January 27th, 2020
+
+Present: Frank Hunleth, Justin Schneck, Hideki Takase, Peer Stritzinger, João Freitas
+Next meeting: February 10th 2020, 12:00 UTC, https://smartrent.zoom.us/j/2999021001
+
+Frank discussed the the embedded working group proposal to the board. The results were positive. There are a few revisions to the financial aspects but they seem acceptable
+
+Frank opened the floor to ask around for everyone to share an update on what is happening in their projects.
+
+Joao
+Building an elixir / erlang image that can be easily deployed. 
+Working on automation to integrate the yocto tooling into CI.
+Researching a bug with calls to missing linux utilities. 
+
+Peer
+First GRiSP 2 hardware has arrived. 
+Researching: Improving boot time (working proposal)
+New project review meeting: GRiSP had a major impact. Great News! :)
+
+Hideki
+Has been spending time writing an article about the power of Nerves in embedded.
+
+Frank
+NervesConf will be held in Chattanooga TN Oct 22nd.
+
+Justin
+Justin gave an update on Elixir 1.10. Everything seems to be functional except for the Nerves tests. 
+
+Updates on proposals
+
+Peer is making progress on the proposal for improving boot time. 
+Peer made a request for more proposals to be crafted and submitted.
+
+The call closed with a discussion about upcoming conferences attendance.
+
+EMPEX LA - Peer
+CodeBEAM SF - Frank, Hideki
+CodeBEAM STO - Peer, maybe Joao
+Lonestar Elixir - Justin
+
 # January 13th, 2020
 
 Present: Frank Hunleth, Justin Schneck, Hideki Takase, Peer Stritzinger, João Freitas
