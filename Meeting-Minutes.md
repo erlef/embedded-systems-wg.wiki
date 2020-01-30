@@ -42,7 +42,7 @@ The call closed with a discussion about upcoming conferences attendance.
 
 * EMPEX LA - Peer
 * CodeBEAM SF - Frank, Hideki
-* CodeBEAM STO - Peer, maybe Joao
+* CodeBEAM STO - Peer, Joao
 * Lonestar Elixir - Justin
 
 # January 13th, 2020
