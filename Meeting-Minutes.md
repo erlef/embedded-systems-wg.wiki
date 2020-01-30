@@ -12,7 +12,7 @@ Frank opened the floor to ask around for everyone to share an update on what is 
 
 ## Update on projects
 
-Joao
+João
 Building an elixir / erlang image that can be easily deployed. 
 Working on automation to integrate the yocto tooling into CI.
 Researching a bug with calls to missing linux utilities. 
@@ -42,7 +42,7 @@ The call closed with a discussion about upcoming conferences attendance.
 
 * EMPEX LA - Peer
 * CodeBEAM SF - Frank, Hideki
-* CodeBEAM STO - Peer, Joao
+* CodeBEAM STO - Peer, João
 * Lonestar Elixir - Justin
 
 # January 13th, 2020
