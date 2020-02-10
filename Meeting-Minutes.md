@@ -1,3 +1,24 @@
+# February 10th, 2020
+
+Present: Frank Hunleth, Hideki Takase, João Freitas
+Next meeting: February 24th 2020, 12:00 UTC, https://smartrent.zoom.us/j/2999021001
+
+## Discussion
+
+Frank discussed the current status of the embedded Erlang website proposal. It is waiting for the board.
+
+## Update on projects
+
+* João - Working on improved Yocto support with CI
+
+* Hideki - Working on technical article for Nerves and reported issue found with latest Raspberry Pi Zero system
+
+* Frank - Gave updates on the improved networking in Nerves and the nerves_initramfs project and its possible future use with erlinit on Yocto.
+
+## Update on proposals
+
+No progress on proposals reported.
+
 # January 27th, 2020
 
 Present: Frank Hunleth, Justin Schneck, Hideki Takase, Peer Stritzinger, João Freitas
